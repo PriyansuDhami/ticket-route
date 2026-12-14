@@ -1,0 +1,58 @@
+{
+  "task": "four-topic 20 Newsgroups document-routing proxy, not real support tickets",
+  "source_train_rows": 2239,
+  "source_test_rows": 1490,
+  "removed_empty_or_duplicate_train": 64,
+  "removed_empty_or_duplicate_test_including_overlap": 44,
+  "fit_rows": 1305,
+  "calibration_rows": 435,
+  "validation_rows": 435,
+  "test_rows": 1446,
+  "macro_f1": 0.8525738335902898,
+  "accuracy": 0.8547717842323651,
+  "threshold": 0.51,
+  "test_coverage": 0.9246196403872753,
+  "accepted_error": 0.10620792819745699,
+  "test_report": {
+    "comp.graphics": {
+      "precision": 0.8915343915343915,
+      "recall": 0.8798955613577023,
+      "f1-score": 0.885676741130092,
+      "support": 383.0
+    },
+    "rec.sport.baseball": {
+      "precision": 0.8723958333333334,
+      "recall": 0.8769633507853403,
+      "f1-score": 0.8746736292428199,
+      "support": 382.0
+    },
+    "sci.space": {
+      "precision": 0.8486486486486486,
+      "recall": 0.8306878306878307,
+      "f1-score": 0.839572192513369,
+      "support": 378.0
+    },
+    "talk.politics.misc": {
+      "precision": 0.7961783439490446,
+      "recall": 0.8250825082508251,
+      "f1-score": 0.8103727714748784,
+      "support": 303.0
+    },
+    "accuracy": 0.8547717842323651,
+    "macro avg": {
+      "precision": 0.8521893043663545,
+      "recall": 0.8531573127704246,
+      "f1-score": 0.8525738335902898,
+      "support": 1446.0
+    },
+    "weighted avg": {
+      "precision": 0.8552863815330256,
+      "recall": 0.8547717842323651,
+      "f1-score": 0.8549382826767109,
+      "support": 1446.0
+    }
+  },
+  "local_single_request_latency_ms_p50": 0.9258499921998009,
+  "local_single_request_latency_ms_p95": 1.542514993343502,
+  "cleaned_train_sha256": "7f40866343ca12e569f3cf0a77bf092b5a23b03ea5fc3f2f53d2c7b82e0489f1"
+}
